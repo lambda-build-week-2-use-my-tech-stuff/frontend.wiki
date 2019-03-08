@@ -14,5 +14,8 @@ Front-End Deployment
 
 Back-End Deployment
 
+A successful git branching model (For this project, your branch would be a feature branch)
+https://nvie.com/posts/a-successful-git-branching-model/
+
 How to run PostgresSQL locally to smooth out deployment issues
 https://github.com/Lambda-School-Labs/Labs8-OfflineReader/wiki/Setting-up-a-PostgreSQL-database-for-local-testing
