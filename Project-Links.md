@@ -14,7 +14,7 @@ Marketing Deployment
 https://lambda-build-week-2-use-my-tech-stuff.github.io/marketing/ourteam.html
 
 Front-End Deployment
-
+https://angry-dubinsky-d707fa.netlify.com/
 
 Back-End Deployment
 https://my-tech-stuff-backend.herokuapp.com/api/post
