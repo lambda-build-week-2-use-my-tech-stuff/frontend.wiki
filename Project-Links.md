@@ -10,9 +10,14 @@ https://github.com/lambda-build-week-2-use-my-tech-stuff
 Team Trello
 https://trello.com/bw2usemytech/home
 
+Marketing Deployment
+https://lambda-build-week-2-use-my-tech-stuff.github.io/marketing/ourteam.html
+
 Front-End Deployment
 
+
 Back-End Deployment
+https://my-tech-stuff-backend.herokuapp.com/api/post
 
 A successful git branching model (For this project, your branch would be a feature branch)
 https://nvie.com/posts/a-successful-git-branching-model/
