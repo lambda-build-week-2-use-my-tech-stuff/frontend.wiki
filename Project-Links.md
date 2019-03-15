@@ -1,3 +1,6 @@
+**Marketing Page Deployment**
+https://lambda-build-week-2-use-my-tech-stuff.github.io/marketing/
+
 **Front-End Deployment**
 https://angry-dubinsky-d707fa.netlify.com/
 
